@@ -1,0 +1,677 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mozilla+Text:wght@200..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Parkinsans:wght@300..800&display=swap"
+    rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <style>
+        @media (max-width: 768px) {
+            p{
+                font-size: 13px;
+            }
+            h1{
+                font-size: 32px;
+            }
+            h2{
+                font-size: 24px;
+            }
+
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body style="font-family: 'Parkinsans', sans-serif;">
+<div id="main">
+    <div class="overflow-x-hidden bg-gray-50 mb-30">
+        <header class="relative py-4 md:py-6">
+            <div class="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+                <div class="relative flex items-center justify-between">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold leading-none text-gray-900 font-pj"><i class="ri-code-ai-line"
+                                style="font-size: 30px; margin: 8px;"></i>MUD.DEV</h1>
+                    </div>
+
+                    <div class="flex lg:hidden">
+                        <button type="button" class="text-gray-900">
+                            <svg class="w-7 h-7" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M4 6h16M4 12h16M4 18h16"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div
+                        class="hidden lg:absolute lg:inset-y-0 lg:flex lg:items-center lg:justify-center lg:space-x-12 lg:-translate-x-1/2 lg:left-1/2">
+                        <a href="#about" title=""
+                            class="text-base font-medium text-gray-900 transition-all duration-200 rounded focus:outline-none font-pj hover:text-opacity-50 focus:ring-1 focus:ring-gray-900 focus:ring-offset-2">
+                            About </a>
+
+                        <a href="#projects" title=""
+                            class="text-base font-medium text-gray-900 transition-all duration-200 rounded focus:outline-none font-pj hover:text-opacity-50 focus:ring-1 focus:ring-gray-900 focus:ring-offset-2">
+                            Projects </a>
+
+                        <a href="#contact" title=""
+                            class="text-base font-medium text-gray-900 transition-all duration-200 rounded focus:outline-none font-pj hover:text-opacity-50 focus:ring-1 focus:ring-gray-900 focus:ring-offset-2">
+                            Contact </a>
+                    </div>
+
+                    <div class="hidden lg:flex lg:items-center lg:justify-center lg:space-x-10">
+                        <a href="#contact" title=""
+                            class="px-5 py-2 text-base font-semibold leading-7 text-gray-900 transition-all duration-200 bg-transparent border border-gray-900 rounded-xl font-pj focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900 hover:bg-gray-900 hover:text-white focus:bg-gray-900 focus:text-white"
+                            role="button">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="relative py-12 sm:py-16 lg:pt-20 xl:pb-0">
+            <div class="relative px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h1
+                        class="mt-5 text-4xl font-bold leading-tight text-gray-900 sm:text-5xl sm:leading-tight lg:text-6xl lg:leading-tight font-pj">
+                        This is Mudassir Khan 👋</h1>
+                    <p class="mx-auto mt-6 leading-7 text-gray-600 ">
+                        I'm a 17 years old FSC Pre-Engineering Student and Passionate Coder. I love building web
+                        applications, Solving Math's problems, and exploring new technologies. Welcome to my personal
+                        website where I share my projects and ideas.
+                    </p>
+
+                    <div class="relative inline-flex mt-10 group">
+                        <div
+                            class="absolute transitiona-all duration-1000 opacity-70 -inset-px bg-gradient-to-r from-[#44BCFF] via-[#FF44EC] to-[#FF675E] rounded-xl blur-lg group-hover:opacity-100 group-hover:-inset-1 group-hover:duration-200 animate-tilt">
+                        </div>
+
+                        <a href="#contact" title=""
+                            class="relative inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all duration-200 bg-gray-900 font-pj rounded-xl focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900"
+                            role="button">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="py-12 bg-gray-50 sm:py-16 lg:py-24" id="about" style="width: 100%;">
+
+        <div class="px-4 mx-auto sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl font-pj">About Me</h2>
+                <p class="mt-4 text-lg leading-relaxed text-gray-600">Hi! I’m Mudassir Khan, a 17-year-old student from
+                    Karachi, Pakistan, currently studying F.Sc Pre-Engineering (12th Grade). I’m deeply passionate about
+                    software engineering, web development, and data science, and I love exploring how technology can
+                    solve real-world problems. Besides coding, I enjoy solving challenging math problems, improving my
+                    English communication skills, and continuously learning new tech concepts. My goal is to become a
+                    skilled software engineer and build projects that make a difference. In my free time, I like
+                    experimenting with programming projects, playing logical games, and expanding my knowledge about
+                    modern web technologies.</p>
+            </div>
+        </div>
+    </section>
+    <section class="py-12 bg-gray-50 sm:py-16 lg:py-24" id="projects">
+        <div class="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+            <div class="flex flex-col items-center">
+                <div class="text-center">
+                    <h2 class="mt-4 text-3xl font-bold text-gray-900 sm:text-4xl xl:text-5xl font-pj">Here's my Progress
+                    </h2>
+                </div>
+
+                <div class="relative mt-10 md:mt-24 md:order-2">
+                    <div class="absolute -inset-x-1 inset-y-16 md:-inset-x-2 md:-inset-y-6">
+                        <div class="w-full h-full max-w-5xl mx-auto rounded-3xl opacity-30 blur-lg filter"
+                            style="background: linear-gradient(90deg, #44ff9a -0.55%, #44b0ff 22.86%, #8b44ff 48.36%, #ff6644 73.33%, #ebff70 99.34%)">
+                        </div>
+                    </div>
+
+                    <div
+                        class="relative grid max-w-lg grid-cols-1 gap-6 mx-auto md:max-w-none lg:gap-10 md:grid-cols-3">
+
+                        <a href="https://teachablemachine.withgoogle.com/models/EM10A_CPX/">
+                            <div class="flex flex-col overflow-hidden shadow-xl">
+                                <div class="flex flex-col justify-between flex-1 p-6 bg-white lg:py-8 lg:px-7">
+                                    <div class="flex-1">
+                                        <img src="https://imgcdn.stablediffusionweb.com/2024/9/7/538d77fc-dba8-4116-8c5d-5ab8bd762d74.jpg"
+                                            alt="">
+                                    </div>
+
+                                    <div class="flex items-center mt-8">
+                                        <div class="ml-4">
+                                            <p class="text-base font-bold text-gray-900 font-pj">Image Detector Model
+                                            </p>
+                                            <p class="mt-0.5 text-sm font-pj text-gray-600">A Model that Detect (Man ,
+                                                women or Baby)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a href="">
+                            <div class="flex flex-col overflow-hidden shadow-xl">
+                                <div class="flex flex-col justify-between flex-1 p-6 bg-white lg:py-8 lg:px-7">
+                                    <div class="flex-1">
+                                        <img src="https://img.freepik.com/premium-photo/old-vintage-robot-singing-into-microphone-table-ai-inelegance-music-industry-audio-musical_1077847-102.jpg"
+                                            alt="">
+                                    </div>
+
+                                    <div class="flex items-center mt-8">
+                                        <div class="ml-4">
+                                            <p class="text-base font-bold text-gray-900 font-pj">Voice Detector Model
+                                            </p>
+                                            <p class="mt-0.5 text-sm font-pj text-gray-600">A Model that Detect Voices
+                                                of (Dog , Human or Cat)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a href="">
+                            <div class="flex flex-col overflow-hidden shadow-xl">
+                                <div class="flex flex-col justify-between flex-1 p-6 bg-white lg:py-8 lg:px-7">
+                                    <div class="flex-1">
+                                        <img src="https://thumbs.dreamstime.com/b/robotic-athlete-lifts-weights-futuristic-gym-vibrant-competition-atmosphere-humanoid-robot-bench-pressing-heavy-379751766.jpg"
+                                            alt="">
+                                    </div>
+
+                                    <div class="flex items-center mt-8">
+                                        <div class="ml-4">
+                                            <p class="text-base font-bold text-gray-900 font-pj">Pose Detector Model</p>
+                                            <p class="mt-0.5 text-sm font-pj text-gray-600">A Model that Detect the Pose
+                                                of (PushUps , PullUps or Squats)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+
+
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="text-gray-600 body-font relative" id="contact">
+        <div class="container px-5 py-24 mx-auto flex sm:flex-nowrap flex-wrap">
+            <div
+                class="lg:w-2/3 md:w-1/2 bg-gray-300 rounded-lg overflow-hidden sm:mr-10 p-10 flex items-end justify-start relative">
+                <iframe width="100%" height="100%" class="absolute inset-0" frameborder="0" title="map" marginheight="0"
+                    marginwidth="0" scrolling="no"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14475.741915815564!2d67.03741740570763!3d24.90018235959169!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33fab842b6aaf%3A0x6294da4f2a286ea7!2sLiaquatabad%20Town%2C%20Karachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1761596188378!5m2!1sen!2s"
+                    style="filter: grayscale(1) contrast(1.2) opacity(0.4);"></iframe>
+                <div class="bg-white relative flex flex-wrap py-6 rounded shadow-md">
+                    <div class="lg:w-1/2 px-6">
+                        <h2 class="title-font font-semibold text-gray-900 tracking-widest text-xs">ADDRESS</h2>
+                        <p class="mt-1">Liaquatabad,Karachi Pakistan</p>
+                    </div>
+                    <div class="lg:w-1/2 px-6 mt-4 lg:mt-0">
+                        <h2 class="title-font font-semibold text-gray-900 tracking-widest text-xs">EMAIL</h2>
+                        <a class="text-blue-500 leading-relaxed mr-10">mudassirkhanq01287832@gmail.com</a>
+                        <h2 class="title-font font-semibold text-gray-900 tracking-widest text-xs mt-4">PHONE</h2>
+                        <p class="leading-relaxed">123-456-7890</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/3 md:w-1/2 bg-white flex flex-col md:ml-auto w-full md:py-8 mt-8 md:mt-0">
+                <h2 class="text-gray-900 text-2xl mb-1 font-medium title-font mb-10">Contact Me</h2>
+                <p></p>
+                <form action="https://formsubmit.co/mudassirkhanq01287832@gmail.com" method="POST">
+                    <div class="relative mb-4">
+                        <label for="name" class="leading-7 text-sm text-gray-600">Name</label>
+                        <input type="text" required id="name" name="name"
+                            class="w-full bg-white rounded border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+                    </div>
+                    <div class="relative mb-4">
+                        <label for="email" class="leading-7 text-sm text-gray-600">Email</label>
+                        <input type="email" required id="email" name="email"
+                            class="w-full bg-white rounded border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+                    </div>
+                    <div class="relative mb-4">
+                        <label for="message" class="leading-7 text-sm text-gray-600">Message</label>
+                        <textarea id="message" required name="message"
+                            class="w-full bg-white rounded border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 h-32 text-base outline-none text-gray-700 py-1 px-3 resize-none leading-6 transition-colors duration-200 ease-in-out"></textarea>
+                    </div>
+                    <button
+                        class="relative inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all duration-200 bg-gray-900 font-pj rounded-xl focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900"
+                        role="button">Submit</button>
+                </form>
+                <p class="text-xs text-gray-500 mt-3">Chicharrones blog helvetica normcore iceland tousled brook viral
+                    artisan.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="py-10 bg-gray-50 sm:pt-16 lg:pt-24">
+        <div class="px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl">
+            <div class="grid grid-cols-2 md:col-span-3 lg:grid-cols-6 gap-y-16 gap-x-12">
+                <div class="col-span-2 md:col-span-3 lg:col-span-2 lg:pr-8">
+                    <img class="w-auto h-9" src="https://cdn.rareblocks.xyz/collection/celebration/images/logo.svg"
+                        alt="" />
+
+                    <p class="text-base leading-relaxed text-gray-600 mt-7">You can also contact with me on these Platform</p>
+
+                    <ul class="flex items-center space-x-3 mt-9">
+                        <!-- <li>
+                            <a href="#" title=""
+                                class="flex items-center justify-center text-white transition-all duration-200 bg-gray-800 rounded-full w-7 h-7 hover:bg-blue-600 focus:bg-blue-600">
+                                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <path
+                                        d="M19.633 7.997c.013.175.013.349.013.523 0 5.325-4.053 11.461-11.46 11.461-2.282 0-4.402-.661-6.186-1.809.324.037.636.05.973.05a8.07 8.07 0 0 0 5.001-1.721 4.036 4.036 0 0 1-3.767-2.793c.249.037.499.062.761.062.361 0 .724-.05 1.061-.137a4.027 4.027 0 0 1-3.23-3.953v-.05c.537.299 1.16.486 1.82.511a4.022 4.022 0 0 1-1.796-3.354c0-.748.199-1.434.548-2.032a11.457 11.457 0 0 0 8.306 4.215c-.062-.3-.1-.611-.1-.923a4.026 4.026 0 0 1 4.028-4.028c1.16 0 2.207.486 2.943 1.272a7.957 7.957 0 0 0 2.556-.973 4.02 4.02 0 0 1-1.771 2.22 8.073 8.073 0 0 0 2.319-.624 8.645 8.645 0 0 1-2.019 2.083z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </li> -->
+
+                        <li>
+                            <a href="https://www.facebook.com/share/1ASNxufTB4/" title=""
+                                class="flex items-center justify-center text-white transition-all duration-200 bg-gray-800 rounded-full w-7 h-7 hover:bg-blue-600 focus:bg-blue-600">
+                                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <path
+                                        d="M13.397 20.997v-8.196h2.765l.411-3.209h-3.176V7.548c0-.926.258-1.56 1.587-1.56h1.684V3.127A22.336 22.336 0 0 0 14.201 3c-2.444 0-4.122 1.492-4.122 4.231v2.355H7.332v3.209h2.753v8.202h3.312z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.instagram.com/mudassirkhan_____/" title=""
+                                class="flex items-center justify-center text-white transition-all duration-200 bg-gray-800 rounded-full w-7 h-7 hover:bg-blue-600 focus:bg-blue-600">
+                                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <path
+                                        d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248zm0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008z">
+                                    </path>
+                                    <circle cx="16.806" cy="7.207" r="1.078"></circle>
+                                    <path
+                                        d="M20.533 6.111A4.605 4.605 0 0 0 17.9 3.479a6.606 6.606 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.554 6.554 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.585 6.585 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71 0 2.442 0 2.753.056 3.71.015.748.156 1.486.419 2.187a4.61 4.61 0 0 0 2.634 2.632 6.584 6.584 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.615 6.615 0 0 0 2.186-.419 4.613 4.613 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.581 6.581 0 0 0-.421-2.217zm-1.218 9.532a5.043 5.043 0 0 1-.311 1.688 2.987 2.987 0 0 1-1.712 1.711 4.985 4.985 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a4.96 4.96 0 0 1-1.669-.311 2.985 2.985 0 0 1-1.719-1.711 5.08 5.08 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654 0-2.437 0-2.686.053-3.655a5.038 5.038 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5.01 5.01 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a4.96 4.96 0 0 1 1.67.311 2.991 2.991 0 0 1 1.712 1.712 5.08 5.08 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655 0 2.436 0 2.698-.043 3.654h-.011z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://github.com/mudassirkhan1249" title=""
+                                class="flex items-center justify-center text-white transition-all duration-200 bg-gray-800 rounded-full w-7 h-7 hover:bg-blue-600 focus:bg-blue-600">
+                                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M12.026 2c-5.509 0-9.974 4.465-9.974 9.974 0 4.406 2.857 8.145 6.821 9.465.499.09.679-.217.679-.481 0-.237-.008-.865-.011-1.696-2.775.602-3.361-1.338-3.361-1.338-.452-1.152-1.107-1.459-1.107-1.459-.905-.619.069-.605.069-.605 1.002.07 1.527 1.028 1.527 1.028.89 1.524 2.336 1.084 2.902.829.091-.645.351-1.085.635-1.334-2.214-.251-4.542-1.107-4.542-4.93 0-1.087.389-1.979 1.024-2.675-.101-.253-.446-1.268.099-2.64 0 0 .837-.269 2.742 1.021a9.582 9.582 0 0 1 2.496-.336 9.554 9.554 0 0 1 2.496.336c1.906-1.291 2.742-1.021 2.742-1.021.545 1.372.203 2.387.099 2.64.64.696 1.024 1.587 1.024 2.675 0 3.833-2.33 4.675-4.552 4.922.355.308.675.916.675 1.846 0 1.334-.012 2.41-.012 2.737 0 .267.178.577.687.479C19.146 20.115 22 16.379 22 11.974 22 6.465 17.535 2 12.026 2z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <p class="text-sm font-semibold tracking-widest text-gray-400 uppercase">Company</p>
+
+                    <ul class="mt-6 space-y-4">
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                About </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Features </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Works </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Career </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <p class="text-sm font-semibold tracking-widest text-gray-400 uppercase">Help</p>
+
+                    <ul class="mt-6 space-y-4">
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Customer Support </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Delivery Details </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Terms & Conditions </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Privacy Policy </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <p class="text-sm font-semibold tracking-widest text-gray-400 uppercase">Resources</p>
+
+                    <ul class="mt-6 space-y-4">
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                iOS & Android </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Watch a Demo </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Customers </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Blog </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <p class="text-sm font-semibold tracking-widest text-gray-400 uppercase">Product</p>
+
+                    <ul class="mt-6 space
+                        <li>
+                            <a href=" #" title=""
+                        class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                        Pricing </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Features </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                Integrations </a>
+                        </li>
+
+                        <li>
+                            <a href="#" title=""
+                                class="flex text-base text-black transition-all duration-200 hover:text-blue-600 focus:text-blue-600">
+                                FAQ </a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+            </div>
+
+
+            <hr class="mt-16 mb-10 border-gray-200" />
+
+            <p class="text-sm text-center text-gray-600">© Copyright 2021, All Rights Reserved by Postcraft</p>
+        </section>
+    </div>
+
+    <script>
+        // Load Locomotive Scroll CSS & JS, wrap page content in a data-scroll-container,
+        // initialize Locomotive Scroll and add simple fade/slide-in animations.
+
+        (function () {
+            // Inject Locomotive CSS
+            const locoCss = document.createElement('link');
+            locoCss.rel = 'stylesheet';
+            locoCss.href = 'https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css';
+            document.head.appendChild(locoCss);
+
+            // Reference to this script so we don't move it
+            const currentScript = document.currentScript;
+
+            // Create scroll container and move all body children (except this script) into it
+            const container = document.createElement('div');
+            container.setAttribute('data-scroll-container', '');
+            container.className = 'scroll-container';
+            while (document.body.firstChild && document.body.firstChild !== currentScript) {
+                container.appendChild(document.body.firstChild);
+            }
+            document.body.insertBefore(container, currentScript);
+
+            // Inject minimal animation CSS
+            const style = document.createElement('style');
+            style.textContent = `
+                [data-scroll-container] * { will-change: transform, opacity; }
+                .animate { opacity: 0; transform: translateY(18px) scale(.995); transition: opacity .65s cubic-bezier(.2,.9,.2,1), transform .7s cubic-bezier(.2,.9,.2,1); }
+                .animate.in-view { opacity: 1; transform: none; }
+                .animate.staggered { transition-delay: var(--delay, 0ms); }
+            `;
+            document.head.appendChild(style);
+
+            // Helper to mark elements we want to animate
+            const markAnimateTargets = () => {
+                // Animate each section as it comes into view
+                container.querySelectorAll('section').forEach((el, i) => {
+                    el.classList.add('animate', 'staggered');
+                    el.style.setProperty('--delay', `${i * 60}ms`);
+                    el.setAttribute('data-scroll', '');
+                });
+
+                // Animate headings & intro content
+                container.querySelectorAll('h1, h2, .max-w-4xl > p, .relative.inline-flex.group').forEach((el, i) => {
+                    if (!el.classList.contains('animate')) {
+                        el.classList.add('animate', 'staggered');
+                        el.style.setProperty('--delay', `${i * 40}ms`);
+                    }
+                });
+
+                // Animate project cards (detect elements with "shadow-xl")
+                Array.from(container.querySelectorAll('*')).forEach((el) => {
+                    if (el.classList && el.classList.contains('shadow-xl')) {
+                        if (!el.classList.contains('animate')) {
+                            el.classList.add('animate', 'staggered');
+                        }
+                    }
+                });
+            };
+
+            markAnimateTargets();
+
+            // Load Locomotive Scroll script
+            const locoScript = document.createElement('script');
+            locoScript.src = 'https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js';
+            locoScript.async = true;
+            locoScript.onload = () => {
+                // Initialize Locomotive Scroll
+                const loco = new LocomotiveScroll({
+                    el: container,
+                    smooth: true,
+                    // tune inertia for a nicer feel
+                    inertia: 0.85,
+                    multiplier: 1,
+                    smartphone: { smooth: true },
+                    tablet: { smooth: true }
+                });
+
+                // Simple viewport check using getBoundingClientRect driven by loco scroll events
+                const animTargets = Array.from(container.querySelectorAll('.animate'));
+                const checkVisibility = () => {
+                    const vh = window.innerHeight;
+                    animTargets.forEach((el) => {
+                        const rect = el.getBoundingClientRect();
+                        // visible threshold: element top enters 85% of viewport height
+                        if (rect.top < vh * 0.85) {
+                            el.classList.add('in-view');
+                        }
+                    });
+                };
+
+                // On locomotive scroll events, run visibility checks
+                loco.on('scroll', () => checkVisibility());
+                // Also run once on init (after a tiny delay to allow initial layout)
+                setTimeout(() => {
+                    loco.update();
+                    checkVisibility();
+                }, 120);
+            };
+            document.body.appendChild(locoScript);
+        })();
+
+        // sections and img Animation and transitions are handled in the above script
+        (function () {
+            const mobileToggle = document.querySelector('header button');
+            let mobileNav;
+            function createMobileNav() {
+                mobileNav = document.createElement('div');
+                mobileNav.style.position = 'fixed';
+                mobileNav.style.inset = '0';
+                mobileNav.style.zIndex = '60';
+                mobileNav.style.background = 'white';
+                mobileNav.style.padding = '1.5rem';
+                mobileNav.innerHTML = `
+                    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                        <strong style="font-size:1.125rem;">MUD.DEV</strong>
+                        <button aria-label="Close menu" id="mobile-close" style="font-size:1.25rem;line-height:1;border:0;background:transparent;">✕</button>
+                    </div>
+                    <nav style="display:flex;flex-direction:column;gap:0.75rem;">
+                        <a href="#about" style="font-size:1.125rem;">About</a>
+                        <a href="#projects" style="font-size:1.125rem;">Projects</a>
+                        <a href="#contact" style="font-size:1.125rem;">Contact</a>
+                    </nav>
+                `;
+                document.body.appendChild(mobileNav);
+                document.getElementById('mobile-close').addEventListener('click', hideMobileNav);
+                mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', hideMobileNav));
+            }
+            function showMobileNav() {
+                if (!mobileNav) createMobileNav();
+                mobileNav.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            }
+            function hideMobileNav() {
+                if (!mobileNav) return;
+                mobileNav.style.display = 'none';
+                document.body.style.overflow = '';
+            }
+            if (mobileToggle) mobileToggle.addEventListener('click', showMobileNav);
+
+            // Make images lazy by default
+            document.querySelectorAll('img').forEach(img => {
+                if (!img.hasAttribute('loading')) img.setAttribute('loading', 'lazy');
+            });
+
+            // Smooth internal anchor scrolling.
+            // Prefer LocomotiveScroll if available; otherwise fallback to native smooth scroll.
+            const container = document.querySelector('[data-scroll-container]') || document.documentElement;
+
+            // Helper to get or create a single locomotive instance (stored on window to avoid duplicates)
+            function getLocoInstance() {
+                if (window.__locoInstance) return window.__locoInstance;
+                if (typeof LocomotiveScroll === 'function') {
+                    try {
+                        window.__locoInstance = new LocomotiveScroll({
+                            el: container,
+                            smooth: true,
+                            smartphone: { smooth: true },
+                            tablet: { smooth: true }
+                        });
+                        return window.__locoInstance;
+                    } catch (err) {
+                        // If instantiation fails, fall through to null
+                    }
+                }
+                return null;
+            }
+
+            // Intercept clicks on same-page anchors
+            document.addEventListener('click', (e) => {
+                const a = e.target.closest('a[href^="#"]');
+                if (!a) return;
+                const href = a.getAttribute('href');
+                if (!href || href === '#') return;
+                const target = document.querySelector(href);
+                if (!target) return;
+
+                e.preventDefault();
+
+                const loco = getLocoInstance();
+                if (loco && typeof loco.scrollTo === 'function') {
+                    // Locomotive's scrollTo accepts an element or selector
+                    loco.scrollTo(target, { offset: 0 });
+                } else {
+                    // Native smooth fallback
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+
+                // Update URL hash without causing an immediate jump
+                history.pushState(null, '', href);
+            });
+
+            // If Locomotive was already initialized elsewhere in the page, ensure instance is available and updated on resize
+            window.addEventListener('resize', () => {
+                if (window.__locoInstance && typeof window.__locoInstance.update === 'function') {
+                    window.__locoInstance.update();
+                }
+            });
+        })();
+
+        const scrollToTopBtn = document.getElementById('scroll-to-top');
+        scrollToTopBtn.addEventListener('click', () => {
+            const loco = window.__locoInstance;
+            if (loco && typeof loco.scrollTo === 'function') {
+                loco.scrollTo(0);
+            } else {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        });
+
+        const scrollObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    scrollToTopBtn.classList.add('visible');
+                } else {
+                    scrollToTopBtn.classList.remove('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        </script>
+
+</body>
+
+</html>
